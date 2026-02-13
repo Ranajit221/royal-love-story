@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ranajit & Auroshree's Royal Story</title>
+  <style>
+    body {
+      font-family: 'Georgia', serif;
+      background: linear-gradient(to bottom, #fdebd0, #f9c5d1);
+      color: #4b2e83;
+      text-align: center;
+      padding: 50px;
+    }
+    h1 { font-size: 3em; }
+    p { font-size: 1.2em; max-width: 700px; margin: 20px auto; line-height: 1.6; }
+    button {
+      padding: 15px 30px;
+      font-size: 1em;
+      margin: 20px;
+      border: none;
+      background-color: #ff6f91;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    button:hover { background-color: #ff4b6e; }
+    .chapter { display: none; }
+    .active { display: block; }
+  </style>
+</head>
+<body>
+  <h1>Ranajit & Auroshree's Royal Love Story</h1>
+  <div id="chapter1" class="chapter active">
+    <p>Once upon a time, in a world filled with dreams, Ranajit first met Auroshree. From that moment, his heart knew she was the queen of his life.</p>
+    <button onclick="nextChapter(2)">Read Next Chapter</button>
+  </div>
+  <div id="chapter2" class="chapter">
+    <p>They shared laughter, adventures, and dreams. Every day, their love grew stronger, like a castle built brick by brick with trust and care.</p>
+    <button onclick="nextChapter(3)">Read Next Chapter</button>
+  </div>
+  <div id="chapter3" class="chapter">
+    <p>Finally, the day came when Ranajit asked Auroshree to be his partner forever. Surrounded by love and blessings, they promised their hearts to each other.</p>
+    <button onclick="nextChapter(4)">Read Next Chapter</button>
+  </div>
+  <div id="chapter4" class="chapter">
+    <p>And so, Ranajit and Auroshree were crowned King and Queen of their own magical kingdom — ruling together with love, respect, and endless happiness.</p>
+    <h2>👑 Long Live the Royal Love! 👑</h2>
+  </div>
+
+  <script>
+    function nextChapter(num) {
+      const current = document.querySelector('.chapter.active');
+      current.classList.remove('active');
+      const next = document.getElementById('chapter' + num);
+      if(next) next.classList.add('active');
+    }
+  </script>
+</body>
+</html>
